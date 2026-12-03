@@ -6,7 +6,18 @@ nvidia:
       aliases: [fast]
     - id: minimaxai/minimax-m3.1-flash
       aliases: [structured, slow]
-
+openrouter:
+  base_url: https://openrouter.ai/api/v1
+  api_key_env: OPENROUTER_API_KEY
+  models:
+    - id: google/gemma-4-26b-a4b-it:free
+      aliases: [fast, structured]
+    - id: liquid/lfm-3-1.7b:free
+      aliases: [fast, structured]
+    - id: particle-ai/particle-1:free
+      aliases: [fast]
+    - id: nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free
+      aliases: [fast, structured]
 ollama:
   base_url: http://localhost:11434/v1
   model: qwen3:30b
